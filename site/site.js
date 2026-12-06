@@ -1,5 +1,6 @@
 // cheyenneosint.com. Three small jobs, each of which the page works without:
-//   1. point the download buttons at the files of the latest GitHub release, and offer this computer's first;
+//   1. offer this computer's installer first, and show the version and size of each file. The buttons already
+//      hold the fixed address of each file in the latest GitHub release, so they download without this script;
 //   2. run the clock in the top bar, in UTC as on the board;
 //   3. enlarge a screenshot when it is clicked.
 
@@ -75,7 +76,7 @@
         }
         out = { version: String(rel.tag_name || '').replace(/^[^0-9]*/, ''), assets };      // 'v0.1.0' or 'desktop-v0.1.0'
       }
-    } catch { /* offline, or GitHub is limiting requests: the buttons keep their link to the releases page */ }
+    } catch { /* offline, or GitHub is limiting requests: the buttons keep the fixed addresses they came with */ }
     if (out) { try { sessionStorage.setItem(CACHE, JSON.stringify(out)); } catch { /* no storage */ } }
     return out;
   }
@@ -90,6 +91,8 @@
       label.textContent = `Download for ${mine.label}`;
       const row = document.querySelector(`.dl-list [data-platform="${mine.row}"]`);
       if (row) row.classList.add('you');
+      const link = document.querySelector(`[data-asset="${mine.asset}"]`);
+      if (link) cta.href = link.href;          // the fixed address of this system's installer
     } else if (system === 'mobile') {
       meta.textContent = 'A desktop app for macOS, Windows and Linux. Open this page on your computer to install it.';
     }
@@ -101,12 +104,13 @@
       $('.dl').classList.add('pending');
       $('#dl-version').textContent = 'First release pending';
       for (const a of document.querySelectorAll('[data-asset]')) a.href = `https://github.com/${REPO}/releases`;
+      cta.href = '#download';
       return;
     }
     if (rel.version) $('#dl-version').textContent = `Version ${rel.version}`;
     for (const a of document.querySelectorAll('[data-asset]')) {
       const found = rel.assets[a.dataset.asset];
-      if (found) a.href = found.url;
+      a.href = found ? found.url : `https://github.com/${REPO}/releases/latest`;      // a release without this file: its page, not a dead link
     }
     for (const s of document.querySelectorAll('[data-size]')) {
       const found = rel.assets[s.dataset.size];
@@ -117,6 +121,8 @@
       cta.href = file.url;
       const bits = [rel.version && `Version ${rel.version}`, mine.note, file.size].filter(Boolean);
       meta.replaceChildren(bits.join('  ·  '), '  ·  ', Object.assign(document.createElement('a'), { href: '#download', textContent: 'Other systems' }));
+    } else if (mine) {
+      cta.href = '#download';
     }
   }
 

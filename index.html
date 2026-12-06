@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cheyenne: OSINT tracking board for satellite imagery</title>
+<meta name="description" content="Cheyenne is a free, open-source desktop app for open-source investigators. See where imaging satellites are, what they have imaged over a place and what they will image next, with ships, aircraft, fires, earthquakes, cameras and weather on the same globe.">
+<meta name="theme-color" content="#010608">
+<link rel="canonical" href="https://cheyenneosint.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cheyenne">
+<meta property="og:title" content="Cheyenne: OSINT tracking board for satellite imagery">
+<meta property="og:description" content="See where imaging satellites are, what they have imaged over a place and what they will image next. Free and open source, for macOS, Windows and Linux.">
+<meta property="og:url" content="https://cheyenneosint.com/">
+<meta property="og:image" content="https://cheyenneosint.com/site/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="site/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="site/apple-touch-icon.png">
+<link rel="preload" href="site/fonts/ShareTechMono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="site/fonts/IBMPlexMono-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site/site.css">
+<script src="site/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<div class="crt" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Cheyenne, top of the page">
+    <span class="brand-mark" aria-hidden="true"></span>
+    <span>
+      <span class="brand-name">CHEYENNE</span>
+      <span class="brand-sub">OSINT TRACKING BOARD</span>
+    </span>
+  </a>
+  <div class="clock" aria-hidden="true" hidden>
+    <div class="clock-main"><span id="clock-time">--:--:--</span><span class="clock-z">Z</span></div>
+    <div class="clock-sub"><span id="clock-date">-- --- ----</span><span class="tag">LIVE</span></div>
+  </div>
+  <nav class="nav" aria-label="Sections">
+    <a href="#features">Features</a>
+    <a href="#local">How it runs</a>
+    <a href="https://github.com/MJCruickshank/cheyenne" rel="noopener">Source</a>
+    <a class="primary" href="#download">Download</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero wrap" id="top">
+  <p class="kicker"><i class="lamp" aria-hidden="true"></i>Free and open source <span class="sep">//</span> macOS, Windows, Linux</p>
+  <h1>The world is yours to verify</h1>
+  <p class="lead">Cheyenne is a tracking board for open-source investigators of conflict, humanitarian crises and natural disasters. One globe shows where imaging satellites are right now, what they have already imaged over a place, and what they are scheduled to image next.</p>
+  <div class="cta">
+    <a class="btn primary big" id="cta" href="#download"><span id="cta-label">Download Cheyenne</span><span class="arrow" aria-hidden="true">↓</span></a>
+    <a class="btn big" href="#features">See what it does</a>
+  </div>
+  <p class="cta-meta" id="cta-meta">Free. No account. Installers for macOS, Windows and Linux.</p>
+
+  <figure class="frame hero-shot">
+    <figcaption class="frame-head"><i class="tick" aria-hidden="true"></i>Board <span class="sep">//</span> Weather-satellite imagery, located Intel reports and a tracked Sentinel-2</figcaption>
+    <a href="site/img/hero-3200.webp" data-zoom>
+      <img src="site/img/hero-1600.webp" srcset="site/img/hero-1600.webp 1600w, site/img/hero-3200.webp 3200w" sizes="(min-width: 1300px) 1238px, 96vw" width="1600" height="940" fetchpriority="high" alt="The Cheyenne board. A globe centred on Africa is wrapped in natural-colour imagery from the weather satellites. Coloured markers across Europe and the Middle East show located Intel reports. A card gives the position, altitude and orbit of Sentinel-2A, which is marked over East Africa with its ground track. A panel on the left lists the tracked satellite fleets.">
+    </a>
+  </figure>
+
+  <ul class="kinds" aria-label="The kinds of data on the board">
+    <li><b><i style="--c: var(--amber)" aria-hidden="true"></i>Satellites</b><span>Optical, SAR &amp; thermal</span></li>
+    <li><b><i style="--c: #5ab4ff" aria-hidden="true"></i>Transport</b><span>Ships &amp; planes</span></li>
+    <li><b><i style="--c: var(--red)" aria-hidden="true"></i>Intel</b><span>Real-time events</span></li>
+    <li><b><i style="--c: var(--ink)" aria-hidden="true"></i>Meteo</b><span>Live view &amp; historic</span></li>
+  </ul>
+</section>
+
+<div id="features"></div>
+
+<section class="wrap sect split" aria-labelledby="h-orbital">
+  <div class="copy">
+    <p class="sect-tag"><span class="num">01</span>Orbital</p>
+    <h2 id="h-orbital">Every pass over a place, past and future</h2>
+    <p>Pick a point or draw an area. Cheyenne lists every scene the open satellites have taken there, and every pass still to come.</p>
+    <ul class="points">
+      <li><b>Live tracking</b> of 23 fleets of imaging satellites, optical and radar, with ground tracks and sensor swaths.</li>
+      <li><b>The archive.</b> Every Sentinel-2, Sentinel-1, Landsat 8/9 and NISAR scene taken over the place.</li>
+      <li><b>The plan.</b> ESA's published acquisition plans, and predicted passes for every other fleet.</li>
+      <li><b>A clock you can move.</b> Jump ahead or speed time up to see where the satellites will be.</li>
+    </ul>
+  </div>
+  <figure class="frame">
+    <figcaption class="frame-head"><i class="tick" aria-hidden="true"></i>Acquisition scan <span class="sep">//</span> Khartoum</figcaption>
+    <a href="site/img/scan-1800.webp" data-zoom>
+      <img src="site/img/scan-900.webp" srcset="site/img/scan-900.webp 900w, site/img/scan-1800.webp 1800w" sizes="(min-width: 980px) 640px, 94vw" width="900" height="539" loading="lazy" decoding="async" alt="A focus point on Khartoum. The panel lists eight Sentinel-2 scenes acquired over it in the last 30 days, each with its date and cloud cover, and a tab of upcoming passes.">
+    </a>
+  </figure>
+</section>
+
+<section class="wrap sect" aria-labelledby="h-imagery">
+  <div class="sect-head">
+    <p class="sect-tag"><span class="num">02</span>Imagery</p>
+    <h2 id="h-imagery">Open the scene on the globe</h2>
+    <p>Free imagery, from Sentinel and Landsat to sub-metre disaster releases, drawn in the visualisation that suits the sensor. Download any of it as GeoTIFF bands or as a PNG.</p>
+  </div>
+  <div class="grid two">
+    <figure class="frame tile">
+      <a href="site/img/optical-1290.webp" data-zoom>
+        <img src="site/img/optical-800.webp" srcset="site/img/optical-800.webp 800w, site/img/optical-1290.webp 1290w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="475" loading="lazy" decoding="async" alt="A Sentinel-2 scene of Khartoum in false-colour infrared on the globe, beside the list of visualisations and the band downloads.">
+      </a>
+      <figcaption><span class="t">Optical<span class="tag">OPT</span></span>True and false colour, and burn, vegetation, water and moisture indices. Here, Khartoum in false-colour infrared.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/sar-1290.webp" data-zoom>
+        <img src="site/img/sar-800.webp" srcset="site/img/sar-800.webp 800w, site/img/sar-1290.webp 1290w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="475" loading="lazy" decoding="async" alt="A Sentinel-1 radar scene of the sea off Suez. Ships at anchor show as bright points on dark water.">
+      </a>
+      <figcaption><span class="t">Radar<span class="tag">SAR</span></span>Sees through cloud and at night. Here, ships at anchor off Suez in a Sentinel-1 scene.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/releases-1290.webp" data-zoom>
+        <img src="site/img/releases-800.webp" srcset="site/img/releases-800.webp 800w, site/img/releases-1290.webp 1290w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="475" loading="lazy" decoding="async" alt="A very-high-resolution Vantor image of a flooded river valley in Nepal, with the scene's details in the panel.">
+      </a>
+      <figcaption><span class="t">Free releases<span class="tag">30-80 CM</span></span>The very-high-resolution imagery that Vantor and Planet release free for major disasters, from 2017 onwards.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/timelapse-1290.webp" data-zoom>
+        <img src="site/img/timelapse-800.webp" srcset="site/img/timelapse-800.webp 800w, site/img/timelapse-1290.webp 1290w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="475" loading="lazy" decoding="async" alt="The time-lapse builder with a preview frame of Khartoum, made from 21 Sentinel-2 dates.">
+      </a>
+      <figcaption><span class="t">Time-lapse<span class="tag">GIF</span></span>One place through every scene in the search window, as an animated GIF.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sect" aria-labelledby="h-live">
+  <div class="sect-head">
+    <p class="sect-tag"><span class="num">03</span>Live layers</p>
+    <h2 id="h-live">Cross-check it with what is happening now</h2>
+    <p>Seven live sources on the same map as the imagery, so a ship, a fire or a report can be set against what the satellite saw.</p>
+  </div>
+  <div class="grid three">
+    <figure class="frame tile">
+      <a href="site/img/ships-1600.webp" data-zoom>
+        <img src="site/img/ships-800.webp" srcset="site/img/ships-800.webp 800w, site/img/ships-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="Live ship positions off Rotterdam and along the Dutch coast, coloured by ship type.">
+      </a>
+      <figcaption><span class="t">Ships<span class="tag">AIS</span></span>Positions and tracks from four free feeds. Record an area to keep a week of AIS on disk.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/aircraft-1600.webp" data-zoom>
+        <img src="site/img/aircraft-800.webp" srcset="site/img/aircraft-800.webp 800w, site/img/aircraft-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="Live aircraft over southern England, with one military aircraft listed in the panel.">
+      </a>
+      <figcaption><span class="t">Aircraft<span class="tag">ADS-B</span></span>Positions from the adsb.fi network, with military aircraft and emergency squawks listed.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/hazards-1600.webp" data-zoom>
+        <img src="site/img/hazards-800.webp" srcset="site/img/hazards-800.webp 800w, site/img/hazards-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="Fire detections across South and South-East Asia and a week of earthquakes around the western Pacific.">
+      </a>
+      <figcaption><span class="t">Fires and earthquakes<span class="tag">FIRMS / USGS</span></span>NASA thermal detections for the last 24 hours to 7 days, and an alert for every earthquake of magnitude 5 or more.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/cameras-1600.webp" data-zoom>
+        <img src="site/img/cameras-800.webp" srcset="site/img/cameras-800.webp 800w, site/img/cameras-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="Public traffic cameras marked along the roads of Los Angeles.">
+      </a>
+      <figcaption><span class="t">Cameras<span class="tag">Live video</span></span>About 6,000 public traffic and road-weather cameras, watched from the map.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/weather-1600.webp" data-zoom>
+        <img src="site/img/weather-800.webp" srcset="site/img/weather-800.webp 800w, site/img/weather-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="The globe wrapped in imagery from the geostationary weather satellites, with the day and night sides visible.">
+      </a>
+      <figcaption><span class="t">Weather<span class="tag">Meteo</span></span>Geostationary satellite imagery, wind and temperature on the globe, and the forecast or history for any point.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/intel-1149.webp" data-zoom>
+        <img src="site/img/intel-800.webp" srcset="site/img/intel-800.webp 800w, site/img/intel-1149.webp 1149w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="533" loading="lazy" decoding="async" alt="Reports from public Telegram channels placed on a map of Ukraine, with one report open.">
+      </a>
+      <figcaption><span class="t">Intel<span class="tag">Telegram</span></span>Public Telegram channels, with each post placed on the map and an alert for new located reports.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sect" aria-labelledby="h-analysis">
+  <div class="sect-head">
+    <p class="sect-tag"><span class="num">04</span>Analysis</p>
+    <h2 id="h-analysis">Three analyses, run on your own computer</h2>
+    <p>Each one works on the free data, and each result goes on the map.</p>
+  </div>
+  <div class="grid three even">
+    <figure class="frame tile">
+      <a href="site/img/dark-vessels-1290.webp" data-zoom>
+        <img src="site/img/dark-vessels-800.webp" srcset="site/img/dark-vessels-800.webp 800w, site/img/dark-vessels-1290.webp 1290w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="487" loading="lazy" decoding="async" alt="Ninety-six objects detected in a Sentinel-1 radar scene of Suez Bay, each ringed on the map and listed in the panel.">
+      </a>
+      <figcaption><span class="t">Dark vessels</span>Finds ships in Sentinel-1 radar scenes and marks those that no AIS broadcast accounts for.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/burn-scars-1290.webp" data-zoom>
+        <img src="site/img/burn-scars-800.webp" srcset="site/img/burn-scars-800.webp 800w, site/img/burn-scars-1290.webp 1290w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="487" loading="lazy" decoding="async" alt="Burnt ground mapped in purple inside a drawn area, from a series of Sentinel-2 dates.">
+      </a>
+      <figcaption><span class="t">Burn scars</span>Maps burnt ground from Sentinel-2, by date or by severity.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/change-1600.webp" data-zoom>
+        <img src="site/img/change-800.webp" srcset="site/img/change-800.webp 800w, site/img/change-1600.webp 1600w" sizes="(min-width: 1000px) 400px, (min-width: 640px) 46vw, 94vw" width="800" height="450" loading="lazy" decoding="async" alt="A share card of a city block. A red patch marks where radar coherence was lost between two NISAR passes.">
+      </a>
+      <figcaption><span class="t">Coherent change</span>Shows where the ground was disturbed between two NISAR radar passes.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="wrap sect split flip" aria-labelledby="h-share">
+  <div class="copy">
+    <p class="sect-tag"><span class="num">05</span>Share</p>
+    <h2 id="h-share">Turn a finding into something you can post</h2>
+    <p>One button makes a card: a picture sized for social media, with the place, the dates and the data credits already on it.</p>
+    <ul class="points">
+      <li><b>Share cards.</b> The current map, an Intel report, or a before and after pair of scenes.</li>
+      <li><b>Map tools.</b> Focus points and areas, a ruler, notes and drawings.</li>
+      <li><b>Shareable views.</b> The address records the view and what is switched on.</li>
+    </ul>
+  </div>
+  <figure class="frame">
+    <figcaption class="frame-head"><i class="tick" aria-hidden="true"></i>Share card <span class="sep">//</span> Before and after</figcaption>
+    <a href="site/img/card-1200.webp" data-zoom>
+      <img src="site/img/card-800.webp" srcset="site/img/card-800.webp 800w, site/img/card-1200.webp 1200w" sizes="(min-width: 980px) 640px, 94vw" width="800" height="450" loading="lazy" decoding="async" alt="A share card with two Sentinel-2 images of an industrial site three days apart. The later image shows a large plume of black smoke.">
+    </a>
+  </figure>
+</section>
+
+<section class="wrap sect" id="local" aria-labelledby="h-local">
+  <div class="sect-head">
+    <p class="sect-tag"><span class="num">06</span>How it runs</p>
+    <h2 id="h-local">On your computer, with your keys</h2>
+  </div>
+  <div class="grid three">
+    <div class="frame note">
+      <h3><i class="tick" aria-hidden="true"></i>Local</h3>
+      <p>Cheyenne runs on your own computer and fetches data straight from the providers. There is no Cheyenne account and no Cheyenne server in between.</p>
+    </div>
+    <div class="frame note">
+      <h3><i class="tick" aria-hidden="true"></i>Keys are optional</h3>
+      <p>The board works as soon as it is installed. Optional keys, most of them free, add more ship feeds and a few extra features. The app lists them the first time it opens and says what each one adds.</p>
+    </div>
+    <div class="frame note">
+      <h3><i class="tick" aria-hidden="true"></i>Open source</h3>
+      <p>The code is on GitHub under the MIT licence. Read it, change it, or <a href="#source">run the board from source</a> in a browser tab.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap sect" id="download" aria-labelledby="h-download">
+  <div class="sect-head">
+    <p class="sect-tag"><span class="num">07</span>Download</p>
+    <h2 id="h-download">Get Cheyenne</h2>
+    <p id="dl-lead">Free for macOS, Windows and Linux. The installer contains everything the app needs.</p>
+  </div>
+
+  <div class="frame dl">
+    <div class="frame-head"><i class="tick" aria-hidden="true"></i>Installers <span class="sep">//</span> <span id="dl-version">Latest release</span></div>
+    <p class="dl-pending" id="dl-pending" hidden>The first release is not published yet. Until it is, <a href="#source">run Cheyenne from source</a>, or watch the <a href="https://github.com/MJCruickshank/cheyenne/releases" rel="noopener">releases page</a>.</p>
+    <ul class="dl-list">
+      <li data-platform="mac">
+        <span class="dl-os"><span class="dl-name">macOS</span><small>Apple silicon (M1 or later)</small></span>
+        <span class="dl-file">.dmg</span>
+        <span class="dl-size" data-size="mac-arm64"></span>
+        <a class="btn" data-asset="mac-arm64" href="https://github.com/MJCruickshank/cheyenne/releases/latest" rel="noopener">Download</a>
+      </li>
+      <li data-platform="mac-intel">
+        <span class="dl-os"><span class="dl-name">macOS</span><small>Intel processor</small></span>
+        <span class="dl-file">.dmg</span>
+        <span class="dl-size" data-size="mac-x64"></span>
+        <a class="btn" data-asset="mac-x64" href="https://github.com/MJCruickshank/cheyenne/releases/latest" rel="noopener">Download</a>
+      </li>
+      <li data-platform="windows">
+        <span class="dl-os"><span class="dl-name">Windows</span><small>Installs for your account, no administrator password</small></span>
+        <span class="dl-file">.exe</span>
+        <span class="dl-size" data-size="windows"></span>
+        <a class="btn" data-asset="windows" href="https://github.com/MJCruickshank/cheyenne/releases/latest" rel="noopener">Download</a>
+      </li>
+      <li data-platform="linux">
+        <span class="dl-os"><span class="dl-name">Linux</span><small>Any distribution</small></span>
+        <span class="dl-file">.AppImage</span>
+        <span class="dl-size" data-size="linux-appimage"></span>
+        <a class="btn" data-asset="linux-appimage" href="https://github.com/MJCruickshank/cheyenne/releases/latest" rel="noopener">Download</a>
+      </li>
+      <li data-platform="linux-deb">
+        <span class="dl-os"><span class="dl-name">Linux</span><small>Debian, Ubuntu, Mint. Preferred on Ubuntu 24.04 and newer</small></span>
+        <span class="dl-file">.deb</span>
+        <span class="dl-size" data-size="linux-deb"></span>
+        <a class="btn" data-asset="linux-deb" href="https://github.com/MJCruickshank/cheyenne/releases/latest" rel="noopener">Download</a>
+      </li>
+    </ul>
+    <p class="dl-foot">All files, checksums and release notes are on the <a href="https://github.com/MJCruickshank/cheyenne/releases" rel="noopener">releases page</a>.</p>
+  </div>
+
+  <div class="grid two after-dl">
+    <div class="frame note">
+      <h3><i class="tick" aria-hidden="true"></i>The first time you open it</h3>
+      <p>The installers do not yet carry a publisher's signature, so macOS and Windows show a warning once.</p>
+      <ul class="points">
+        <li><b>macOS</b> says the app cannot be opened. Open System Settings, then Privacy &amp; Security, scroll down and choose <kbd>Open Anyway</kbd>.</li>
+        <li><b>Windows</b> shows a blue "Windows protected your PC" box. Choose <kbd>More info</kbd>, then <kbd>Run anyway</kbd>.</li>
+        <li><b>Linux:</b> open the .deb with your software installer, or allow the .AppImage to run as a program and open it.</li>
+      </ul>
+    </div>
+    <div class="frame note" id="source">
+      <h3><i class="tick" aria-hidden="true"></i>Or run it from source</h3>
+      <p>The same board in a browser tab, with Python 3.9 or newer:</p>
+      <pre><code>git clone https://github.com/MJCruickshank/cheyenne.git
+cd cheyenne
+./run.sh</code></pre>
+      <p>Then open <code>http://localhost:8642/</code>. On Windows, run <code>python server.py</code> instead. The <a href="https://github.com/MJCruickshank/cheyenne#readme" rel="noopener">README</a> has the full guide.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <div>
+      <span class="brand-name small">CHEYENNE</span>
+      <p>Free software under the MIT licence. Cheyenne is an independent project. The satellite data, imagery and live feeds it shows belong to their providers, who are <a href="https://github.com/MJCruickshank/cheyenne#credits-and-licences" rel="noopener">credited in the README</a>.</p>
+    </div>
+    <nav aria-label="Project links">
+      <a href="https://github.com/MJCruickshank/cheyenne" rel="noopener">Source on GitHub</a>
+      <a href="https://github.com/MJCruickshank/cheyenne#readme" rel="noopener">Documentation</a>
+      <a href="https://github.com/MJCruickshank/cheyenne/releases" rel="noopener">Releases</a>
+      <a href="https://github.com/MJCruickshank/cheyenne/issues" rel="noopener">Report a problem</a>
+    </nav>
+  </div>
+</footer>
+
+<dialog class="zoom" id="zoom" aria-label="Screenshot, enlarged">
+  <form method="dialog"><button class="btn" aria-label="Close the enlarged screenshot">Close <span aria-hidden="true">X</span></button></form>
+  <img id="zoom-img" alt="">
+  <p id="zoom-cap"></p>
+</dialog>
+
+</body>
+</html>

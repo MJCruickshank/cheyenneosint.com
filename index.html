@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cheyenne: OSINT tracking board for satellite imagery</title>
-<meta name="description" content="Cheyenne is a free, open-source desktop app for open-source investigators. See where imaging satellites are, what they have imaged over a place and what they will image next, with ships, aircraft, fires, earthquakes, cameras and weather on the same globe.">
+<meta name="description" content="Cheyenne is a free, open-source desktop app for open-source investigators. See where imaging satellites are, what they have imaged over a place and what they will image next, with ships, aircraft, fires, earthquakes, cameras and weather on the same globe, and build what you find into an investigation to share.">
 <meta name="theme-color" content="#010608">
 <link rel="canonical" href="https://cheyenneosint.com/">
 <meta property="og:type" content="website">
@@ -179,8 +179,8 @@
 <section class="wrap sect" aria-labelledby="h-analysis">
   <div class="sect-head">
     <p class="sect-tag"><span class="num">04</span>Analysis</p>
-    <h2 id="h-analysis">Three analyses, run on your own computer</h2>
-    <p>Each one works on the free data, and each result goes on the map.</p>
+    <h2 id="h-analysis">Five analyses, run on your own computer</h2>
+    <p>Each one works on the free data. The results go on the map, or into a graph that runs back for years.</p>
   </div>
   <div class="grid three even">
     <figure class="frame tile">
@@ -202,6 +202,20 @@
       <figcaption><span class="t">Coherent change</span>Shows where the ground was disturbed between two NISAR radar passes.</figcaption>
     </figure>
   </div>
+  <div class="grid two then">
+    <figure class="frame tile">
+      <a href="site/img/lights-1600.webp" data-zoom>
+        <img src="site/img/lights-800.webp" srcset="site/img/lights-800.webp 800w, site/img/lights-1600.webp 1600w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="480" loading="lazy" decoding="async" alt="Khartoum at night in NASA Black Marble imagery, with a 50 km square drawn around the city. The panel graphs its mean radiance from 2012 to 2026: a slow rise, then a fall of about four fifths in 2023.">
+      </a>
+      <figcaption><span class="t">Night lights over time<span class="tag">VIIRS</span></span>NASA's Black Marble nightly imagery on the globe, and a graph of an area's mean radiance from 2012 to last night. Here, Khartoum before and during the war.</figcaption>
+    </figure>
+    <figure class="frame tile">
+      <a href="site/img/ndvi-1600.webp" data-zoom>
+        <img src="site/img/ndvi-800.webp" srcset="site/img/ndvi-800.webp 800w, site/img/ndvi-1600.webp 1600w" sizes="(min-width: 820px) 600px, 94vw" width="800" height="480" loading="lazy" decoding="async" alt="Farmland in southern Zambia in MODIS vegetation imagery, with a 100 km square drawn on it. The panel graphs five years of NDVI against its normal, and below it the anomaly as bars above and below zero.">
+      </a>
+      <figcaption><span class="t">Vegetation over time<span class="tag">NDVI</span></span>An area's NDVI and its anomaly: how far each 16 days sits from the normal for that time of year. Here, five seasons of farmland in southern Zambia.</figcaption>
+    </figure>
+  </div>
 </section>
 
 <section class="wrap sect split flip" aria-labelledby="h-share">
@@ -211,6 +225,7 @@
     <p>One button makes a card: a picture sized for social media, with the place, the dates and the data credits already on it.</p>
     <ul class="points">
       <li><b>Share cards.</b> The current map, an Intel report, or a before and after pair of scenes.</li>
+      <li><b>Graphs.</b> Night lights and vegetation over time, saved as pictures or as CSV.</li>
       <li><b>Map tools.</b> Focus points and areas, a ruler, notes and drawings.</li>
       <li><b>Shareable views.</b> The address records the view and what is switched on.</li>
     </ul>
@@ -223,9 +238,37 @@
   </figure>
 </section>
 
+<section class="wrap sect" id="investigations" aria-labelledby="h-inv">
+  <div class="split">
+    <div class="copy">
+      <p class="sect-tag"><span class="num">06</span>Investigations</p>
+      <h2 id="h-inv">From a question to your conclusions</h2>
+      <p>Collect cards and graphs as you work, then lay them out as a line of inquiry: the question you are asking, the evidence that answers it, and what you conclude.</p>
+      <ul class="points">
+        <li><b>Traces.</b> Any share card, night-lights or vegetation graph, or time-lapse, added with one button.</li>
+        <li><b>The line of inquiry.</b> Drag the traces into order and write a note under each one.</li>
+        <li><b>Your name on it.</b> Your handle and picture go on every image.</li>
+        <li><b>Export.</b> A numbered series of images to post in order, one tall image, or a PDF.</li>
+      </ul>
+    </div>
+    <figure class="frame">
+      <figcaption class="frame-head"><i class="tick" aria-hidden="true"></i>Investigation <span class="sep">//</span> The Barič explosion</figcaption>
+      <a href="site/img/investigation-1600.webp" data-zoom>
+        <img src="site/img/investigation-800.webp" srcset="site/img/investigation-800.webp 800w, site/img/investigation-1600.webp 1600w" sizes="(min-width: 980px) 640px, 94vw" width="800" height="480" loading="lazy" decoding="async" alt="An investigation of the explosion at Barič, Serbia, on 12 December 2026. Under the question, three traces are joined by arrows: a Sentinel-2 before and after, NISAR coherent change and a night-lights graph, each with a note. The conclusions are below, and the traces wait in a tray on the left.">
+      </a>
+    </figure>
+  </div>
+  <figure class="frame series">
+    <figcaption class="frame-head"><i class="tick" aria-hidden="true"></i>Export <span class="sep">//</span> The same investigation as five numbered images</figcaption>
+    <a href="site/img/series-3200.webp" data-zoom>
+      <img src="site/img/series-1600.webp" srcset="site/img/series-1600.webp 1600w, site/img/series-3200.webp 3200w" sizes="(min-width: 1300px) 1238px, 96vw" width="1600" height="312" loading="lazy" decoding="async" alt="Five square images in a row: the question, the before and after, the coherent change, the night-lights graph, and the conclusions. Each has the title, its number, a track of the five steps along the bottom, and the author's handle.">
+    </a>
+  </figure>
+</section>
+
 <section class="wrap sect" id="local" aria-labelledby="h-local">
   <div class="sect-head">
-    <p class="sect-tag"><span class="num">06</span>How it runs</p>
+    <p class="sect-tag"><span class="num">07</span>How it runs</p>
     <h2 id="h-local">On your computer, with your keys</h2>
   </div>
   <div class="grid three">
@@ -246,7 +289,7 @@
 
 <section class="wrap sect" id="download" aria-labelledby="h-download">
   <div class="sect-head">
-    <p class="sect-tag"><span class="num">07</span>Download</p>
+    <p class="sect-tag"><span class="num">08</span>Download</p>
     <h2 id="h-download">Get Cheyenne</h2>
     <p id="dl-lead">Free for macOS, Windows and Linux. The installer contains everything the app needs.</p>
   </div>
